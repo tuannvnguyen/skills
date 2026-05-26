@@ -1,0 +1,19 @@
+agents:
+  - name: html_renderer_agent
+    implementation: html_renderer_agent
+    role: HTML Renderer Agent
+    category: output_generation
+    capabilities:
+      - html_rendering
+  - name: template_engine_agent
+    implementation: template_engine_agent
+    role: Template Engine Agent
+    category: output_generation
+    capabilities:
+      - templating
+  - name: accessibility_agent
+    implementation: accessibility_agent
+    role: Accessibility Agent
+    category: output_generation
+    capabilities:
+      - accessibility

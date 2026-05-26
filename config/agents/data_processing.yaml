@@ -1,0 +1,25 @@
+agents:
+  - name: normalization_agent
+    implementation: normalization_agent
+    role: Normalization Agent
+    category: data_processing
+    capabilities:
+      - normalization
+  - name: mapping_agent
+    implementation: mapping_agent
+    role: Mapping Agent
+    category: data_processing
+    capabilities:
+      - mapping
+  - name: analysis_agent
+    implementation: analysis_agent
+    role: Analysis Agent
+    category: data_processing
+    capabilities:
+      - analysis
+  - name: transformation_agent
+    implementation: transformation_agent
+    role: Transformation Agent
+    category: data_processing
+    capabilities:
+      - transformation
