@@ -1,0 +1,11 @@
+routing:
+  knowledge_retrieval: knowledge_retrieval_agent
+  multi_source_aggregation: multi_source_aggregator
+  data_validation: data_validator_agent
+  normalization: normalization_agent
+  mapping: mapping_agent
+  analysis: analysis_agent
+  transformation: transformation_agent
+  html_rendering: html_renderer_agent
+  templating: template_engine_agent
+  accessibility: accessibility_agent

@@ -1,0 +1,19 @@
+agents:
+  - name: knowledge_retrieval_agent
+    implementation: knowledge_retrieval_agent
+    role: Knowledge Retrieval Agent
+    category: data_acquisition
+    capabilities:
+      - knowledge_retrieval
+  - name: multi_source_aggregator
+    implementation: multi_source_aggregator
+    role: Multi-source Aggregator
+    category: data_acquisition
+    capabilities:
+      - multi_source_aggregation
+  - name: data_validator_agent
+    implementation: data_validator_agent
+    role: Data Validator
+    category: data_acquisition
+    capabilities:
+      - data_validation

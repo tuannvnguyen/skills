@@ -1,0 +1,31 @@
+agents:
+  - name: principal_engineer_reviewer
+    implementation: principal_engineer_reviewer
+    role: Principal Engineer Reviewer
+    category: quality_assurance
+    capabilities:
+      - architecture_review
+  - name: senior_qa_agent
+    implementation: senior_qa_agent
+    role: Senior QA Agent
+    category: quality_assurance
+    capabilities:
+      - qa_review
+  - name: ux_reviewer_agent
+    implementation: ux_reviewer_agent
+    role: UX Reviewer Agent
+    category: quality_assurance
+    capabilities:
+      - ux_review
+  - name: security_reviewer_agent
+    implementation: security_reviewer_agent
+    role: Security Reviewer Agent
+    category: quality_assurance
+    capabilities:
+      - security_review
+  - name: performance_reviewer_agent
+    implementation: performance_reviewer_agent
+    role: Performance Reviewer Agent
+    category: quality_assurance
+    capabilities:
+      - performance_review

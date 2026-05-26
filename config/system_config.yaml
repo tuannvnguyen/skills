@@ -1,0 +1,13 @@
+system:
+  max_iterations: 5
+  retry_limit: 2
+  llm:
+    provider: openai-compatible
+    model: gpt-4.1-mini
+    transport: configurable
+  orchestration:
+    execution_mode: asyncio
+    dependency_strategy: dag
+    message_bus: in_memory
+    shared_state_store: in_memory
+    task_queue: priority
